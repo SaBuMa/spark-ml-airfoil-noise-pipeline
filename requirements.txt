@@ -1,0 +1,5 @@
+# PySpark needs Java 17+ installed on the machine.
+# The course lab ran PySpark 4.0.5.
+pyspark>=4.0,<4.1
+numpy>=1.26        # required by pyspark.ml, and used by the tests as an independent witness
+pytest>=8.0
